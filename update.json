@@ -1,11 +1,11 @@
 {
   "v": 1,
   "product": "fin",
-  "version": "1.0.8",
-  "url": "https://raw.githubusercontent.com/AsisSergey/fin/main/finance-1.0.8.zip",
-  "sha256": "2bf17ed27202ee9c42dda8bca0ad9f193ce7de172c9b2d976b85a3d2d2b69fe8",
+  "version": "1.0.9",
+  "url": "https://raw.githubusercontent.com/AsisSergey/fin/main/finance-1.0.9.zip",
+  "sha256": "5efd1b9329c7748919a44f680124072c92f833f395f373765e86fa12bb69007a",
   "released": "2026-12-14",
-  "notes": "Разделы «Лицензия» и «Обновления»; проверка обновлений и списка отзыва — каждые 15 минут, предложение обновиться появляется без перезапуска программы; в «Ключах» подсказано, что revoked.json нужно загрузить на сайт вручную.",
-  "size": 25010600,
-  "sig": "egSWcRSlkhlUbQDaHQDb3x2QG7s9yYd4c0kX-HGC8HHvoO_Wu0LFFMW7cPcQpt61FtdgFggIy4F9V1MhzJ9CAQ"
+  "notes": "Новое название — «Фриланс | Финансы». Файлы программы переименованы; при обновлении с 1.0.8 старый EXE убирается автоматически.",
+  "size": 25013566,
+  "sig": "uOTpb77I3mXkJjQ8m4raVkhfailZ5jfCGULSF1cNLTcrm6rqgDLDBwtVRdWxQcPddM6kAGc-IHEGGZAWW4CNAQ"
 }
