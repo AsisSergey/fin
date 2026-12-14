@@ -1,11 +1,11 @@
 {
   "v": 1,
   "product": "fin",
-  "version": "1.0.12",
-  "url": "https://raw.githubusercontent.com/AsisSergey/fin/main/finance-1.0.12.zip",
-  "sha256": "c842e0fcc175e47c34d0da1b7002eb648c4b4b13c50408de4b0e500626af9e30",
+  "version": "1.0.13",
+  "url": "https://raw.githubusercontent.com/AsisSergey/fin/main/finance-1.0.13.zip",
+  "sha256": "d48e7e3cb626c886e237632a614c0f10ecedd08bcb8b7c85a80a5797bfffd0f3",
   "released": "2026-12-14",
-  "notes": "Исправлено: окно программы больше не останавливает сервер, если Edge перезапускает свой процесс (ошибка «Failed to fetch» на вкладках после открытия). Программа следит за окном, а не за процессом-лаунчером.",
-  "size": 25021012,
-  "sig": "1fp16sEvTjsHCtorNYp2QrPlvL1YBDyhwmEsGQEeJKTeBcDXzrgWd9B9fGm6GfhO3lK9bwjFL9q6YRDyvfHxBQ"
+  "notes": "Этапы и способы оплаты: кнопка «Изменить» → «Применить». Переименование меняет название во всех заказах и чеках (включая закрытые и корзину); совпадающие названия объединяются.",
+  "size": 25024014,
+  "sig": "ifDYUJ0Lvoc9QnZTiIndlCI4tepup0_Y5ll987N31ojlp7dO5EqTQQY_VB2GFTsDX5dRsfCTFf4RIPx_C7SgBQ"
 }
