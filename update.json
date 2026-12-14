@@ -1,11 +1,11 @@
 {
   "v": 1,
   "product": "fin",
-  "version": "1.0.6",
-  "url": "https://raw.githubusercontent.com/AsisSergey/fin/main/finance-1.0.6.zip",
-  "sha256": "67f7b09cd3666db14f5ed4a583ae6eec517c4bc21e1e6479c10fdcc7597ff4dd",
+  "version": "1.0.7",
+  "url": "https://raw.githubusercontent.com/AsisSergey/fin/main/finance-1.0.7.zip",
+  "sha256": "fd3321e417688a786b4d45246be1a41aa2409377fdda6f3182f26552d2735e21",
   "released": "2026-12-14",
-  "notes": "Окно о блокировке больше не всплывает поверх настроек: статус «ключ отозван» показан прямо в блоке «Настройки → Лицензия», блок раскрывается сам, в шапке — красный бейдж; дублирующие строки статуса убраны.",
-  "size": 25010669,
-  "sig": "hHrsmgn_xbD9tTaPSVwzTTXwRPmghzPGUFMeGlCOyNwH6KqVmJiutvLkF0zDi338fAQxBgy8XYXdJuHiaTiqDQ"
+  "notes": "Блок «Настройки → Лицензия» разделён на два раздела — «Лицензия» и «Обновления» (черта + своя зона у обновлений, кнопка «Проверить обновление программы»).",
+  "size": 25010880,
+  "sig": "lW0CJZnAUspbo1uIwHfyYNGbM3-pVKaMLvN1Myzk-qHua2cuKEmHnPkHwaYbu1kuAnuM0n8g13o1zCpE931YDA"
 }
