@@ -1,11 +1,11 @@
 {
   "v": 1,
   "product": "fin",
-  "version": "1.0.10",
-  "url": "https://raw.githubusercontent.com/AsisSergey/fin/main/finance-1.0.10.zip",
-  "sha256": "03439a9c603e3bca363b9743ab2d43896652a744c9d637b82102872a6a4168ef",
+  "version": "1.0.11",
+  "url": "https://raw.githubusercontent.com/AsisSergey/fin/main/finance-1.0.11.zip",
+  "sha256": "78f72729eefd5b45da1ce0e6634bfdb4fd29f6538a690bf4f53d959f4c545513",
   "released": "2026-12-14",
-  "notes": "Техническое обновление: единый протокол подписи, общий разбор POST-запросов, поведенческие проверки интерфейса. Интерфейс и данные без изменений.",
-  "size": 25019715,
-  "sig": "5D5rq6J9s7ii5esV_7ZTVC1B6MW2rlZnOkstZ3GriJO8lv226hnuIbYYkyNrBToLJwD5tLriVzcNkTN0VtmWDg"
+  "notes": "График «Поступления по месяцам» теперь столбцами: видны нулевые месяцы, неполный месяц помечен, период берётся из верхнего фильтра.",
+  "size": 25020390,
+  "sig": "0Xzst-ky_WEIVO_BeRo9bGMy_uf40gfQzAVqJDiYwGttQhWqm6JPvPaplPe3XuJfKpPFFsjGf8b-3os6XHcZDg"
 }
