@@ -1,11 +1,11 @@
 {
   "v": 1,
   "product": "fin",
-  "version": "1.0.4",
-  "url": "https://raw.githubusercontent.com/AsisSergey/fin/main/finance-1.0.4.zip",
-  "sha256": "1f6abba02d0786baad01b207f6027c7153d855a7aa9c10aa573ac092ea7c3e7d",
+  "version": "1.0.5",
+  "url": "https://raw.githubusercontent.com/AsisSergey/fin/main/finance-1.0.5.zip",
+  "sha256": "b685764a84d7dcb4b9d1de0ac2eb840fbca61c3a79773e5e565f11dc994ec43f",
   "released": "2026-12-14",
-  "notes": "Исправлен отзыв ключа по коду машины; в окне лицензии видно, почему «сервер обновлений недоступен» (адрес и причина по каждому), и проверен ли список отозванных ключей; «Проверить обновления» больше не отдаёт кэш; проверка среды показывает состояние сети.",
-  "size": 25005942,
-  "sig": "bwDVxtm9z0FJWRRLCIXjNNxJUBhJtlQ8BUtdle-CXJ96PWlvmdrQBZCMKypAEr3_kEyC9jHRmdwM7Z7XRe4iCA"
+  "notes": "Проверка обновлений и списка отозванных ключей работает, даже если сертификат сервера не проходит проверку (файлы всё равно подписаны), и показывает настоящую причину сбоя.",
+  "size": 25008551,
+  "sig": "3Afm9p3WeBr4NA60L5DnxoZWdoYThvW1y3A1UvSOgPnsFeIaC19dWZBMphlR4K1KfCzvzvRCOuh2ZXZvy-bODA"
 }
