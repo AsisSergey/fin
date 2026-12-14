@@ -1,11 +1,11 @@
 {
   "v": 1,
   "product": "fin",
-  "version": "1.0.7",
-  "url": "https://raw.githubusercontent.com/AsisSergey/fin/main/finance-1.0.7.zip",
-  "sha256": "fd3321e417688a786b4d45246be1a41aa2409377fdda6f3182f26552d2735e21",
+  "version": "1.0.8",
+  "url": "https://raw.githubusercontent.com/AsisSergey/fin/main/finance-1.0.8.zip",
+  "sha256": "2bf17ed27202ee9c42dda8bca0ad9f193ce7de172c9b2d976b85a3d2d2b69fe8",
   "released": "2026-12-14",
-  "notes": "Блок «Настройки → Лицензия» разделён на два раздела — «Лицензия» и «Обновления» (черта + своя зона у обновлений, кнопка «Проверить обновление программы»).",
-  "size": 25010880,
-  "sig": "lW0CJZnAUspbo1uIwHfyYNGbM3-pVKaMLvN1Myzk-qHua2cuKEmHnPkHwaYbu1kuAnuM0n8g13o1zCpE931YDA"
+  "notes": "Разделы «Лицензия» и «Обновления»; проверка обновлений и списка отзыва — каждые 15 минут, предложение обновиться появляется без перезапуска программы; в «Ключах» подсказано, что revoked.json нужно загрузить на сайт вручную.",
+  "size": 25010600,
+  "sig": "egSWcRSlkhlUbQDaHQDb3x2QG7s9yYd4c0kX-HGC8HHvoO_Wu0LFFMW7cPcQpt61FtdgFggIy4F9V1MhzJ9CAQ"
 }
