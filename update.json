@@ -1,11 +1,11 @@
 {
   "v": 1,
   "product": "fin",
-  "version": "1.0.14",
-  "url": "https://raw.githubusercontent.com/AsisSergey/fin/main/finance-1.0.14.zip",
-  "sha256": "1a7faec39a54e6bd2610f727918b1aeaf332b2e190eb35c010379be7c54f9699",
-  "released": "2026-12-15",
-  "notes": "1.0.14: исправлен импорт из Базиса для шапки таблицы ниже 5-й строки и проекта в B4; отпечаток сборки теперь единый в version.txt, /api/health и подвале меню.",
-  "size": 25027244,
-  "sig": "blWWOrq6di0aUUbDi9OkSV1qyj8gcNqXl9Ebs3vLUASGjnzJXdJnBTcf_6n0ZHg99a0lQ97HzmB6D-a1VRsXBw"
+  "version": "1.0.16",
+  "url": "https://raw.githubusercontent.com/AsisSergey/fin/main/finance-1.0.16.zip",
+  "sha256": "0de03015e7f44f7ba9559abe7ae4e109d54fab455db47aac51ec22c8fa120578",
+  "released": "2026-12-23",
+  "notes": "Экспорт Excel: папка с готовым актом теперь сразу открывается поверх окна, а сам файл выделяется в Проводнике. Контрагенты: двойной клик по строке открывает редактирование, как в чеках; карточка — по нажатию на аватар.",
+  "size": 25040169,
+  "sig": "aGTuMEdzKgiu9NKFf-QlM5rSof5-_sIbLSQQTwi2ONLoHij0hAyhCZKTJuLyLNyVu77fib8QO2g-ZtQgnrvnCA"
 }
