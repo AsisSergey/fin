@@ -1,5 +1,8 @@
 {
   "ids": [],
+  "issued_at": 1798043028,
+  "meta_sig": "Ox_lwc8dWCaKe4MJy27rCzdeND_Wrf61SUBRGdqrAYA7ti-_LLR4uYRR_1Ut0PPJ99AQPSjbKIaSXBLoUIKECg",
+  "seq": 1,
   "sig": "OSgrgAD07FuYkxnNdf73sZ-H4Qcp8xRVcSj04Bimz85RymQ2Pz63lSZVrTuvfTqUBoQh90iGrGNNx4CvN0uYCA",
   "v": 1
 }
