@@ -1,11 +1,11 @@
 {
   "v": 1,
   "product": "fin",
-  "version": "1.0.17",
-  "url": "https://raw.githubusercontent.com/AsisSergey/fin/main/finance-1.0.17.zip",
-  "sha256": "ba4c0ca92b271150ca5d2d1cc6184a8445a1bd2174e9777c4b9d737939b2c5dd",
+  "version": "1.0.18",
+  "url": "https://raw.githubusercontent.com/AsisSergey/fin/main/finance-1.0.18.zip",
+  "sha256": "aaf876cbf4af20935944ec9769a743ec1f8eee1b2030784133a3a11258157161",
   "released": "2026-12-23",
-  "notes": "Исправлен расчёт «Долг» в Обзоре: теперь это общий итог по всем заказам минус все авансы и переплаты — независимо от того, какому клиенту они принадлежат. Пример: заказы 1200 + 700, чеки 100 + 900 → долг 900.",
-  "size": 25038043,
-  "sig": "Rihx_0_h1Igvw1xL7oauWmcOwVHEKXSTy4x6AxQpxfz43pRAFttsa0XIZGM2bpCW6DgYdZ-2B3Q94a_j4KTwCg"
+  "notes": "1.0.18: усилена защита обновлений, лицензий и импорта Excel; исправлены суммы, этапы заказов, резервные копии и мелкие ошибки интерфейса.",
+  "size": 25170313,
+  "sig": "QZdcP9briQwJl78IKmVy2IJZq7LwR9_MMNPrA6gcoJDwsiSV_E0P-nEqEz57SZhNPkdz6br4F28FlqOvviw_AA"
 }
