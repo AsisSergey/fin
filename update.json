@@ -1,11 +1,11 @@
 {
   "v": 1,
   "product": "fin",
-  "version": "1.0.20",
-  "url": "https://raw.githubusercontent.com/AsisSergey/fin/main/finance-1.0.20.zip",
-  "sha256": "ab08da67dce41a6d9187517d1ece92deafdd82f64c99bf91b2421374c0b3ef80",
-  "released": "2026-12-27",
-  "notes": "1.0.20: значок на рабочем столе теперь обновляется автоматически — проводник перечитывает ярлык при первом запуске новой версии. Данные и лицензия не затрагиваются.",
-  "size": 25620903,
-  "sig": "_vkg3x3vnke2KDJLgVF8fldGZmbIQ-wlKV7Ka0wYe0mztPs8n6qNSAOhcVz_x4pzvBUSMsDwBLpeOKCyh-WFBg"
+  "version": "1.0.21",
+  "url": "https://raw.githubusercontent.com/AsisSergey/fin/main/finance-1.0.21.zip",
+  "sha256": "2f30749c9aa3d7f8f214383fe21b22b5ae3901734af0265fe76cb0632f876938",
+  "released": "2026-12-28",
+  "notes": "Версия 1.0.21: галочки «Учитывать налог» в заказе и чеке; подсказка «Остаток долга» у статуса «Частично»; карточка «Долг» открывает окно «Заказы с долгом»; в подвале меню — версия программы без пометки «демо».",
+  "size": 25625199,
+  "sig": "KKxfwz-ww7aRlVJvlJ-lbgeAmyxNT1sxsCFaZn5yC-Y5Ew3D32fKUbvgSoxHA_EvLVlYdXpL4T1gCGUEyR8bDg"
 }
