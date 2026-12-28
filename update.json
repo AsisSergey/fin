@@ -1,11 +1,11 @@
 {
   "v": 1,
   "product": "fin",
-  "version": "1.0.21",
-  "url": "https://raw.githubusercontent.com/AsisSergey/fin/main/finance-1.0.21.zip",
-  "sha256": "2f30749c9aa3d7f8f214383fe21b22b5ae3901734af0265fe76cb0632f876938",
+  "version": "1.0.22",
+  "url": "https://raw.githubusercontent.com/AsisSergey/fin/main/finance-1.0.22.zip",
+  "sha256": "81f33f79f67b4eed37f4a100b885715108e0e676fb8d98ad775f13700493121f",
   "released": "2026-12-28",
-  "notes": "Версия 1.0.21: галочки «Учитывать налог» в заказе и чеке; подсказка «Остаток долга» у статуса «Частично»; карточка «Долг» открывает окно «Заказы с долгом»; в подвале меню — версия программы без пометки «демо».",
-  "size": 25625199,
-  "sig": "KKxfwz-ww7aRlVJvlJ-lbgeAmyxNT1sxsCFaZn5yC-Y5Ew3D32fKUbvgSoxHA_EvLVlYdXpL4T1gCGUEyR8bDg"
+  "notes": "Выставить счёт в «Заказах»: меню заказа → счёт на оплату с авансом (0/30/50/70%% или своя сумма), сроком и условиями оплаты; PNG/JPEG в папку заказа или общую папку счетов.",
+  "size": 25634962,
+  "sig": "-gXcrEYneoGJbclqfECeCXUQtFXS3eReSnzOuGnc_ZI49KmEuH5LVS4MY_T2QpFE7kMlBxyqH7ccRZR1hUO3DA"
 }
