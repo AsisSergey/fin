@@ -1,11 +1,11 @@
 {
   "v": 1,
   "product": "fin",
-  "version": "1.0.23",
-  "url": "https://raw.githubusercontent.com/AsisSergey/fin/main/finance-1.0.23.zip",
-  "sha256": "0196946155eae38702b0f61a6772fec6c385a89efbbd279da5ef6094a8a3a147",
+  "version": "1.0.24",
+  "url": "https://raw.githubusercontent.com/AsisSergey/fin/main/finance-1.0.24.zip",
+  "sha256": "063ca8e8cf9c53d8c5bfc13184ebd793b1b42ed4f58a944caa91f0cec3ddf137",
   "released": "2026-12-28",
-  "notes": "Исправлено: после обновления при запуске сохраняются две последние копии для отката (раньше удалялась самая свежая).",
-  "size": 25638780,
-  "sig": "FVg57w1VRy-XRl9kJAj3woJGfuP0Y-3shWspAppYdPLQxLCirTLc-PQHpntx1oBLdDA5O3FhnesrUdVOuXneAQ"
+  "notes": "1.0.24 — исправления по итогам QA. Счёт: если покрыт только аванс, а остаток ещё не оплачен, плашка показывает «АВАНС ОПЛАЧЕН»; «ОПЛАЧЕНО» — только при полной оплате. Счёт: изображение в data URL с переводами строк и пробелами теперь принимается. Тесты изолированы от реального профиля и лицензии. 367 Python + 39 Node, приёмка 26/26.",
+  "size": 25638319,
+  "sig": "wM9iI6ZhMcJvD53Fslh-9J_rZ3snRSv6SA4oyeRmF8Ic4lQNtYrwe3XsubpAbI6PxRiV8J4tl-NDadaBKTstDg"
 }
