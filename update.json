@@ -1,11 +1,11 @@
 {
   "v": 1,
   "product": "fin",
-  "version": "1.0.22",
-  "url": "https://raw.githubusercontent.com/AsisSergey/fin/main/finance-1.0.22.zip",
-  "sha256": "81f33f79f67b4eed37f4a100b885715108e0e676fb8d98ad775f13700493121f",
+  "version": "1.0.23",
+  "url": "https://raw.githubusercontent.com/AsisSergey/fin/main/finance-1.0.23.zip",
+  "sha256": "0196946155eae38702b0f61a6772fec6c385a89efbbd279da5ef6094a8a3a147",
   "released": "2026-12-28",
-  "notes": "Выставить счёт в «Заказах»: меню заказа → счёт на оплату с авансом (0/30/50/70% или своя сумма), сроком и условиями оплаты; PNG/JPEG в папку заказа или общую папку счетов.",
-  "size": 25634962,
-  "sig": "2KJG1TNpY63ziVGQ9B9kBaBhci1hjqmOOlRjLZY587NbIeAenA_KjnSFSJ1wt9s7uq5KGvrT-UhBqgRTVxuSCQ"
+  "notes": "Исправлено: после обновления при запуске сохраняются две последние копии для отката (раньше удалялась самая свежая).",
+  "size": 25638780,
+  "sig": "FVg57w1VRy-XRl9kJAj3woJGfuP0Y-3shWspAppYdPLQxLCirTLc-PQHpntx1oBLdDA5O3FhnesrUdVOuXneAQ"
 }
